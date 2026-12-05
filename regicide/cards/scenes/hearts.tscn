@@ -1,18 +1,32 @@
 [gd_scene format=3 uid="uid://hg4qtfupjkja"]
 
+[ext_resource type="Script" uid="uid://dcbn8m3hh0wgk" path="res://cards/scripts/heart_readme.gd" id="1_5xmhy"]
 [ext_resource type="Texture2D" uid="uid://ppd6her5fcln" path="res://assets/Hearts/heart_0001.png" id="1_hot1m"]
 [ext_resource type="Texture2D" uid="uid://bc4w246smjjh6" path="res://assets/Hearts/heart_0002.png" id="2_5xmhy"]
+[ext_resource type="Script" uid="uid://b0ds6flvxhjgt" path="res://cards/scripts/heart_card_scripts/ace_h.gd" id="2_jxt6n"]
 [ext_resource type="Texture2D" uid="uid://bcriiws0scasa" path="res://assets/Hearts/heart_0003.png" id="3_jxt6n"]
+[ext_resource type="Script" uid="uid://k3wgeakq16tq" path="res://cards/scripts/heart_card_scripts/two_h.gd" id="4_tlikf"]
 [ext_resource type="Texture2D" uid="uid://ct2cu3smgfqew" path="res://assets/Hearts/heart_0004.png" id="4_y3hh6"]
 [ext_resource type="Texture2D" uid="uid://b7lufvaqr8dl2" path="res://assets/Hearts/heart_0005.png" id="5_tlikf"]
 [ext_resource type="Texture2D" uid="uid://4xtwbkeeokcj" path="res://assets/Hearts/heart_0006.png" id="6_8aan1"]
+[ext_resource type="Script" uid="uid://dtl27dm4gq1f7" path="res://cards/scripts/heart_card_scripts/three_h.gd" id="6_tlikf"]
 [ext_resource type="Texture2D" uid="uid://bdxqpx4vokoyc" path="res://assets/Hearts/heart_0007.png" id="7_4vmsb"]
+[ext_resource type="Script" uid="uid://da8phkjvp6j4u" path="res://cards/scripts/heart_card_scripts/four_h.gd" id="8_8aan1"]
 [ext_resource type="Texture2D" uid="uid://boha167a30y03" path="res://assets/Hearts/heart_0008.png" id="8_ebcrv"]
 [ext_resource type="Texture2D" uid="uid://v20j10fvhvqs" path="res://assets/Hearts/heart_0009.png" id="9_j86jq"]
+[ext_resource type="Script" uid="uid://c3ib4icnykv7b" path="res://cards/scripts/heart_card_scripts/five_h.gd" id="10_4vmsb"]
 [ext_resource type="Texture2D" uid="uid://cryg2bpg78cfc" path="res://assets/Hearts/heart_0010.png" id="10_dk5ed"]
 [ext_resource type="Texture2D" uid="uid://c32c31hkdx502" path="res://assets/Hearts/heart_0011.png" id="11_xnx5l"]
+[ext_resource type="Script" uid="uid://du7iq77jwadpw" path="res://cards/scripts/heart_card_scripts/six_h.gd" id="12_ebcrv"]
 [ext_resource type="Texture2D" uid="uid://c3ytagyfxv52l" path="res://assets/Hearts/heart_0012.png" id="12_sg6t3"]
 [ext_resource type="Texture2D" uid="uid://d4dwcjt3xupsp" path="res://assets/Hearts/heart_0013.png" id="13_cvlqy"]
+[ext_resource type="Script" uid="uid://catqb82mwcsr" path="res://cards/scripts/heart_card_scripts/seven_h.gd" id="14_j86jq"]
+[ext_resource type="Script" uid="uid://dwomb5p76c73w" path="res://cards/scripts/heart_card_scripts/eight_h.gd" id="16_dk5ed"]
+[ext_resource type="Script" uid="uid://ba43voh24d1rl" path="res://cards/scripts/heart_card_scripts/nine_h.gd" id="18_xnx5l"]
+[ext_resource type="Script" uid="uid://c33aqq51k0gl4" path="res://cards/scripts/heart_card_scripts/ten_h.gd" id="20_sg6t3"]
+[ext_resource type="Script" uid="uid://b4pxsacgggbsw" path="res://cards/scripts/heart_card_scripts/jack_h.gd" id="22_cvlqy"]
+[ext_resource type="Script" uid="uid://bwveb3tfvo2w4" path="res://cards/scripts/heart_card_scripts/queen_h.gd" id="24_bqdqk"]
+[ext_resource type="Script" uid="uid://dtipdhe755i0m" path="res://cards/scripts/heart_card_scripts/king_h.gd" id="26_b8102"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bqdqk"]
 atlas = ExtResource("1_hot1m")
@@ -210,55 +224,95 @@ animations = [{
 }]
 
 [node name="Hearts" type="Node2D" unique_id=715977961]
+script = ExtResource("1_5xmhy")
 
-[node name="Ace" type="AnimatedSprite2D" parent="." unique_id=1786091826]
-position = Vector2(131, 100)
+[node name="Ace" type="Node2D" parent="." unique_id=871704987]
+script = ExtResource("2_jxt6n")
+metadata/_edit_group_ = true
+
+[node name="Ace" type="AnimatedSprite2D" parent="Ace" unique_id=1786091826]
 sprite_frames = SubResource("SpriteFrames_6pfil")
 
-[node name="Two" type="AnimatedSprite2D" parent="." unique_id=169500956]
-position = Vector2(233, 98)
+[node name="Two" type="Node2D" parent="." unique_id=580585047]
+script = ExtResource("4_tlikf")
+metadata/_edit_group_ = true
+
+[node name="Two" type="AnimatedSprite2D" parent="Two" unique_id=169500956]
 sprite_frames = SubResource("SpriteFrames_10egt")
 
-[node name="Three" type="AnimatedSprite2D" parent="." unique_id=464611353]
-position = Vector2(336, 99)
+[node name="Three" type="Node2D" parent="." unique_id=686284770]
+script = ExtResource("6_tlikf")
+metadata/_edit_group_ = true
+
+[node name="Three" type="AnimatedSprite2D" parent="Three" unique_id=464611353]
 sprite_frames = SubResource("SpriteFrames_ng5r3")
 
-[node name="Four" type="AnimatedSprite2D" parent="." unique_id=2141844529]
-position = Vector2(446, 99)
+[node name="Four" type="Node2D" parent="." unique_id=630803266]
+script = ExtResource("8_8aan1")
+metadata/_edit_group_ = true
+
+[node name="Four" type="AnimatedSprite2D" parent="Four" unique_id=2141844529]
 sprite_frames = SubResource("SpriteFrames_0htgc")
 
-[node name="Five" type="AnimatedSprite2D" parent="." unique_id=1168352372]
-position = Vector2(551, 99)
+[node name="Five" type="Node2D" parent="." unique_id=1473780173]
+script = ExtResource("10_4vmsb")
+metadata/_edit_group_ = true
+
+[node name="Five" type="AnimatedSprite2D" parent="Five" unique_id=1168352372]
 sprite_frames = SubResource("SpriteFrames_e3je4")
 
-[node name="Six" type="AnimatedSprite2D" parent="." unique_id=446737719]
-position = Vector2(656, 100)
+[node name="Six" type="Node2D" parent="." unique_id=1898147367]
+script = ExtResource("12_ebcrv")
+metadata/_edit_group_ = true
+
+[node name="Six" type="AnimatedSprite2D" parent="Six" unique_id=446737719]
 sprite_frames = SubResource("SpriteFrames_xbe8k")
 
-[node name="Seven" type="AnimatedSprite2D" parent="." unique_id=1277445215]
-position = Vector2(762, 101)
+[node name="Seven" type="Node2D" parent="." unique_id=1131110986]
+script = ExtResource("14_j86jq")
+metadata/_edit_group_ = true
+
+[node name="Seven" type="AnimatedSprite2D" parent="Seven" unique_id=1277445215]
 sprite_frames = SubResource("SpriteFrames_pxavu")
 
-[node name="Eight" type="AnimatedSprite2D" parent="." unique_id=1078521870]
-position = Vector2(129, 234)
+[node name="Eight" type="Node2D" parent="." unique_id=144110471]
+script = ExtResource("16_dk5ed")
+metadata/_edit_group_ = true
+
+[node name="Eight" type="AnimatedSprite2D" parent="Eight" unique_id=1078521870]
 sprite_frames = SubResource("SpriteFrames_pbryu")
 
-[node name="Nine" type="AnimatedSprite2D" parent="." unique_id=264436926]
-position = Vector2(234, 235)
+[node name="Nine" type="Node2D" parent="." unique_id=384745013]
+script = ExtResource("18_xnx5l")
+metadata/_edit_group_ = true
+
+[node name="Nine" type="AnimatedSprite2D" parent="Nine" unique_id=264436926]
 sprite_frames = SubResource("SpriteFrames_6wtwm")
 
-[node name="Ten" type="AnimatedSprite2D" parent="." unique_id=1263508830]
-position = Vector2(338, 234)
+[node name="Ten" type="Node2D" parent="." unique_id=1394593737]
+script = ExtResource("20_sg6t3")
+metadata/_edit_group_ = true
+
+[node name="Ten" type="AnimatedSprite2D" parent="Ten" unique_id=1263508830]
 sprite_frames = SubResource("SpriteFrames_568kv")
 
-[node name="Jack" type="AnimatedSprite2D" parent="." unique_id=751325991]
-position = Vector2(446, 234)
+[node name="Jack" type="Node2D" parent="." unique_id=398026594]
+script = ExtResource("22_cvlqy")
+metadata/_edit_group_ = true
+
+[node name="Jack" type="AnimatedSprite2D" parent="Jack" unique_id=751325991]
 sprite_frames = SubResource("SpriteFrames_jqky2")
 
-[node name="Queen" type="AnimatedSprite2D" parent="." unique_id=538151683]
-position = Vector2(550, 235)
+[node name="Queen" type="Node2D" parent="." unique_id=2119338918]
+script = ExtResource("24_bqdqk")
+metadata/_edit_group_ = true
+
+[node name="Queen" type="AnimatedSprite2D" parent="Queen" unique_id=538151683]
 sprite_frames = SubResource("SpriteFrames_4nkb8")
 
-[node name="King" type="AnimatedSprite2D" parent="." unique_id=617399687]
-position = Vector2(656, 235)
+[node name="King" type="Node2D" parent="." unique_id=1601285515]
+script = ExtResource("26_b8102")
+metadata/_edit_group_ = true
+
+[node name="King" type="AnimatedSprite2D" parent="King" unique_id=617399687]
 sprite_frames = SubResource("SpriteFrames_oumuq")

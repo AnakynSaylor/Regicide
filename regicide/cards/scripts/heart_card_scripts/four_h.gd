@@ -1,0 +1,17 @@
+extends hearts
+
+## This is the Four of Hearts. This script is for stuff that only the ace of clubs
+## can do, like deal 4 damage and pair itself with other cards to use their 
+## abilities and add to its damage 
+## (This can be done by the Ace, Two, Three, and Four of any suit)
+
+
+@export var dmg = 4;
+@onready var sprite = $Four;
+
+
+func get_sprite():
+	return sprite;
+
+## unsure what functions are going to be needed in this class until I
+## figure out how I am going to set up the actual game
