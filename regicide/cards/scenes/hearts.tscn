@@ -43,6 +43,8 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b8102"]
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_b8102"]
 atlas = ExtResource("2_5xmhy")
 region = Rect2(0, 0, 96, 128)
@@ -233,12 +235,26 @@ metadata/_edit_group_ = true
 [node name="Ace" type="AnimatedSprite2D" parent="Ace" unique_id=1786091826]
 sprite_frames = SubResource("SpriteFrames_6pfil")
 
+[node name="Body" type="Area2D" parent="Ace" unique_id=500752425]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ace/Body" unique_id=170485532]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
+
 [node name="Two" type="Node2D" parent="." unique_id=580585047]
 script = ExtResource("4_tlikf")
 metadata/_edit_group_ = true
 
 [node name="Two" type="AnimatedSprite2D" parent="Two" unique_id=169500956]
 sprite_frames = SubResource("SpriteFrames_10egt")
+
+[node name="Body" type="Area2D" parent="Two" unique_id=1478230556]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Two/Body" unique_id=1960845727]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
 
 [node name="Three" type="Node2D" parent="." unique_id=686284770]
 script = ExtResource("6_tlikf")
@@ -247,12 +263,26 @@ metadata/_edit_group_ = true
 [node name="Three" type="AnimatedSprite2D" parent="Three" unique_id=464611353]
 sprite_frames = SubResource("SpriteFrames_ng5r3")
 
+[node name="Body" type="Area2D" parent="Three" unique_id=1845166624]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Three/Body" unique_id=2056295219]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
+
 [node name="Four" type="Node2D" parent="." unique_id=630803266]
 script = ExtResource("8_8aan1")
 metadata/_edit_group_ = true
 
 [node name="Four" type="AnimatedSprite2D" parent="Four" unique_id=2141844529]
 sprite_frames = SubResource("SpriteFrames_0htgc")
+
+[node name="Body" type="Area2D" parent="Four" unique_id=721645524]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Four/Body" unique_id=168243082]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
 
 [node name="Five" type="Node2D" parent="." unique_id=1473780173]
 script = ExtResource("10_4vmsb")
@@ -261,12 +291,26 @@ metadata/_edit_group_ = true
 [node name="Five" type="AnimatedSprite2D" parent="Five" unique_id=1168352372]
 sprite_frames = SubResource("SpriteFrames_e3je4")
 
+[node name="Body" type="Area2D" parent="Five" unique_id=2051281158]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Five/Body" unique_id=1396932734]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
+
 [node name="Six" type="Node2D" parent="." unique_id=1898147367]
 script = ExtResource("12_ebcrv")
 metadata/_edit_group_ = true
 
 [node name="Six" type="AnimatedSprite2D" parent="Six" unique_id=446737719]
 sprite_frames = SubResource("SpriteFrames_xbe8k")
+
+[node name="Body" type="Area2D" parent="Six" unique_id=1750831532]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Six/Body" unique_id=1743433559]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
 
 [node name="Seven" type="Node2D" parent="." unique_id=1131110986]
 script = ExtResource("14_j86jq")
@@ -275,12 +319,26 @@ metadata/_edit_group_ = true
 [node name="Seven" type="AnimatedSprite2D" parent="Seven" unique_id=1277445215]
 sprite_frames = SubResource("SpriteFrames_pxavu")
 
+[node name="Body" type="Area2D" parent="Seven" unique_id=652146498]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Seven/Body" unique_id=1246604659]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
+
 [node name="Eight" type="Node2D" parent="." unique_id=144110471]
 script = ExtResource("16_dk5ed")
 metadata/_edit_group_ = true
 
 [node name="Eight" type="AnimatedSprite2D" parent="Eight" unique_id=1078521870]
 sprite_frames = SubResource("SpriteFrames_pbryu")
+
+[node name="Body" type="Area2D" parent="Eight" unique_id=1992959860]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Eight/Body" unique_id=1443745868]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
 
 [node name="Nine" type="Node2D" parent="." unique_id=384745013]
 script = ExtResource("18_xnx5l")
@@ -289,12 +347,26 @@ metadata/_edit_group_ = true
 [node name="Nine" type="AnimatedSprite2D" parent="Nine" unique_id=264436926]
 sprite_frames = SubResource("SpriteFrames_6wtwm")
 
+[node name="Body" type="Area2D" parent="Nine" unique_id=2016639774]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Nine/Body" unique_id=5901633]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
+
 [node name="Ten" type="Node2D" parent="." unique_id=1394593737]
 script = ExtResource("20_sg6t3")
 metadata/_edit_group_ = true
 
 [node name="Ten" type="AnimatedSprite2D" parent="Ten" unique_id=1263508830]
 sprite_frames = SubResource("SpriteFrames_568kv")
+
+[node name="Body" type="Area2D" parent="Ten" unique_id=1887481172]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ten/Body" unique_id=1215087088]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
 
 [node name="Jack" type="Node2D" parent="." unique_id=398026594]
 script = ExtResource("22_cvlqy")
@@ -303,6 +375,13 @@ metadata/_edit_group_ = true
 [node name="Jack" type="AnimatedSprite2D" parent="Jack" unique_id=751325991]
 sprite_frames = SubResource("SpriteFrames_jqky2")
 
+[node name="Body" type="Area2D" parent="Jack" unique_id=998366984]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Jack/Body" unique_id=2051748963]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
+
 [node name="Queen" type="Node2D" parent="." unique_id=2119338918]
 script = ExtResource("24_bqdqk")
 metadata/_edit_group_ = true
@@ -310,9 +389,50 @@ metadata/_edit_group_ = true
 [node name="Queen" type="AnimatedSprite2D" parent="Queen" unique_id=538151683]
 sprite_frames = SubResource("SpriteFrames_4nkb8")
 
+[node name="Body" type="Area2D" parent="Queen" unique_id=308672012]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Queen/Body" unique_id=1964535606]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
+
 [node name="King" type="Node2D" parent="." unique_id=1601285515]
 script = ExtResource("26_b8102")
 metadata/_edit_group_ = true
 
 [node name="King" type="AnimatedSprite2D" parent="King" unique_id=617399687]
 sprite_frames = SubResource("SpriteFrames_oumuq")
+
+[node name="Body" type="Area2D" parent="King" unique_id=63825609]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="King/Body" unique_id=867035091]
+scale = Vector2(4.79, 6.4)
+shape = SubResource("RectangleShape2D_b8102")
+
+[connection signal="area_entered" from="Ace/Body" to="Ace" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Ace/Body" to="Ace" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Two/Body" to="Two" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Two/Body" to="Two" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Three/Body" to="Three" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Three/Body" to="Three" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Four/Body" to="Four" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Four/Body" to="Four" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Five/Body" to="Five" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Five/Body" to="Five" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Six/Body" to="Six" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Six/Body" to="Six" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Seven/Body" to="Seven" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Seven/Body" to="Seven" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Eight/Body" to="Eight" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Eight/Body" to="Eight" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Nine/Body" to="Nine" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Nine/Body" to="Nine" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Ten/Body" to="Ten" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Ten/Body" to="Ten" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Jack/Body" to="Jack" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Jack/Body" to="Jack" method="_on_body_area_exited"]
+[connection signal="area_entered" from="Queen/Body" to="Queen" method="_on_body_area_entered"]
+[connection signal="area_exited" from="Queen/Body" to="Queen" method="_on_body_area_exited"]
+[connection signal="area_entered" from="King/Body" to="King" method="_on_body_area_entered"]
+[connection signal="area_exited" from="King/Body" to="King" method="_on_body_area_exited"]

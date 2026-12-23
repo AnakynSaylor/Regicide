@@ -3,6 +3,7 @@ extends Node2D
 
 const DECKSIZE = 52;
 const FACECARDDECK = 12;
+const HANDSIZE = 8;
 @onready var screen = $Screen;
 @onready var window = get_window();
 @onready var deck = $Screen/Deck;
@@ -22,10 +23,10 @@ func _ready() -> void:
 	screen.size = window.size;
 	player_deck = deck.init_deck(DECKSIZE);
 	castle_deck = deck.init_deck(FACECARDDECK);
-	hand.resize(8); #hand can only hold 8 cards
+	hand.resize(HANDSIZE);
 	deck.fill_deck_regicide(player_deck, castle_deck);
 	##deck.print_deck(player_deck);
-	print("\n");
+	##print("\n");
 	##deck.print_deck(castle_deck);
 	
 	
@@ -58,14 +59,15 @@ func add_to_hand(index, value):
 func add_top_of_cd_to_screen(new_deck):
 	var card = deck.peek(new_deck);
 	
-	card.sprite.scale = Vector2(2,2);
+	card.scale = Vector2(2,2);
+	# I scale the sprite but not the item 
 	card.set_position(castle_deck_xy);
+	
 	# since the global position of the control is the top left of the item
 	# and the global position of the cards is the center of them. 
-	# to fully put it in the control I could do two things:
-	# - move the card on the screen to the position by adding size.x/2 and size.y/2
-	# - change the pivot point of the cards to all be the top left. <-- unsure if this will work
-	# going to use the first one for now
+	# to fully put it in the control I have to move the card on the screen 
+	# to the position by adding size.x/2 and size.y/2 
+	# (adding moves the card down and to the right) 
 	
 	card.position += Vector2(card_size_x/2.0, card_size_y/2.0);
 	card.show();
