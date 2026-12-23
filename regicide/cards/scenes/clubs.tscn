@@ -409,6 +409,3 @@ metadata/_edit_group_ = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="King/Body" unique_id=1054669035]
 scale = Vector2(4.79, 6.4)
 shape = SubResource("RectangleShape2D_g4v7s")
-
-[connection signal="mouse_entered" from="Ace/Body" to="Ace" method="_on_body_mouse_entered"]
-[connection signal="mouse_exited" from="Ace/Body" to="Ace" method="_on_body_mouse_exited"]
