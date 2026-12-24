@@ -9,5 +9,8 @@ extends hearts
 func get_sprite():
 	return sprite;
 
-## unsure what functions are going to be needed in this class until I
-## figure out how I am going to set up the actual game
+func _on_body_mouse_entered() -> void:
+	_on_body_mouse_entered_parent()
+
+func _on_body_mouse_exited() -> void:
+	_on_body_mouse_exited_parent()

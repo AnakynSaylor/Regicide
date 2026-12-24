@@ -40,3 +40,10 @@ extends Card
 ## it can call this function.
 func get_suit():
 	return suit.Heart;
+
+func _on_body_mouse_entered_parent() -> void:
+	position.y -= 15;
+
+
+func _on_body_mouse_exited_parent() -> void:
+	position.y += 15;

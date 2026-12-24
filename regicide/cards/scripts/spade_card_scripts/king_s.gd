@@ -17,5 +17,9 @@ func get_sprite():
 
 func get_health():
 	return health;
-## unsure what functions are going to be needed in this class until I
-## figure out how I am going to set up the actual game
+
+func _on_body_mouse_entered() -> void:
+	pass
+
+func _on_body_mouse_exited() -> void:
+	pass

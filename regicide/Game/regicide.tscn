@@ -11,6 +11,7 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
+mouse_filter = 2
 
 [node name="Hand" type="Control" parent="Screen" unique_id=177842790]
 layout_mode = 1
@@ -33,9 +34,6 @@ offset_bottom = 256.0
 color = Color(0.1859808, 0.18598095, 0.18598092, 0.2784314)
 
 [node name="Deck" parent="Screen" unique_id=1049714309 instance=ExtResource("1_n86lh")]
-
-[node name="Cards" parent="Screen/Deck" index="0" unique_id=1288336710]
-visible = true
 
 [node name="Ace" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="0" unique_id=385495541]
 visible = false

@@ -10,7 +10,6 @@
 script = ExtResource("1_6rx7s")
 
 [node name="Cards" type="Node2D" parent="." unique_id=1288336710]
-visible = false
 
 [node name="Clubs" parent="Cards" unique_id=1575475296 instance=ExtResource("2_6430h")]
 

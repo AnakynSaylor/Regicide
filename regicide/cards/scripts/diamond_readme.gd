@@ -49,3 +49,10 @@ func get_health():
 	if(self.dmg <= 10):
 		return 0;
 	return self.get_health();
+
+func _on_body_mouse_entered_parent() -> void:
+	position.y -= 15;
+
+
+func _on_body_mouse_exited_parent() -> void:
+	position.y += 15;
