@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://bm1kh36o5sicj" path="res://cards/scripts/club_card_scripts/ace_c.gd" id="2_0spvr"]
 [ext_resource type="Texture2D" uid="uid://qif6366ynxsl" path="res://assets/Clubs/club_0002.png" id="2_b4umw"]
 [ext_resource type="Texture2D" uid="uid://celgknwlr8d17" path="res://assets/Clubs/club_0003.png" id="3_0spvr"]
+[ext_resource type="Texture2D" uid="uid://blytk0abokbym" path="res://assets/card_back.png" id="4_ojfj2"]
 [ext_resource type="Texture2D" uid="uid://df4d6i86o4kaw" path="res://assets/Clubs/club_0004.png" id="4_s8g54"]
 [ext_resource type="Script" uid="uid://djc4hb3t1l4fc" path="res://cards/scripts/club_card_scripts/two_c.gd" id="4_sfjgx"]
 [ext_resource type="Texture2D" uid="uid://dkmqs2gv8adpy" path="res://assets/Clubs/club_0005.png" id="5_sfjgx"]
@@ -32,11 +33,18 @@
 atlas = ExtResource("1_nrf5v")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_jhu78"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_5pxpk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jhu78")
 }],
 "loop": 1,
 "name": &"default",
@@ -47,11 +55,18 @@ animations = [{
 atlas = ExtResource("2_b4umw")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_jc1ec"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ay64e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jc1ec")
 }],
 "loop": 1,
 "name": &"default",
@@ -62,11 +77,18 @@ animations = [{
 atlas = ExtResource("3_0spvr")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_7r2jn"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_57qmd"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ojfj2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7r2jn")
 }],
 "loop": 1,
 "name": &"default",
@@ -77,11 +99,18 @@ animations = [{
 atlas = ExtResource("4_s8g54")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_nuq37"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_d0u6y"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_dfp7i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nuq37")
 }],
 "loop": 1,
 "name": &"default",
@@ -92,11 +121,18 @@ animations = [{
 atlas = ExtResource("5_sfjgx")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_15bv6"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_3gngh"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_23k3k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15bv6")
 }],
 "loop": 1,
 "name": &"default",
@@ -107,11 +143,18 @@ animations = [{
 atlas = ExtResource("6_etwnt")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_hstmq"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_fcnqv"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_c7gor")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hstmq")
 }],
 "loop": 1,
 "name": &"default",
@@ -122,11 +165,18 @@ animations = [{
 atlas = ExtResource("7_gc4ft")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_yje5e"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_7numd"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8crky")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yje5e")
 }],
 "loop": 1,
 "name": &"default",
@@ -137,11 +187,18 @@ animations = [{
 atlas = ExtResource("8_5gtnx")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_jqw1v"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_p1u0y"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ibbev")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jqw1v")
 }],
 "loop": 1,
 "name": &"default",
@@ -152,11 +209,18 @@ animations = [{
 atlas = ExtResource("9_8nkem")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_8h1wh"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_5s0fj"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_eb1qq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8h1wh")
 }],
 "loop": 1,
 "name": &"default",
@@ -167,11 +231,18 @@ animations = [{
 atlas = ExtResource("10_7ru83")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ab8h"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_33x8s"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8uosu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ab8h")
 }],
 "loop": 1,
 "name": &"default",
@@ -182,11 +253,18 @@ animations = [{
 atlas = ExtResource("11_qosg4")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6dvo"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_2j2di"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_txo3o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c6dvo")
 }],
 "loop": 1,
 "name": &"default",
@@ -197,11 +275,18 @@ animations = [{
 atlas = ExtResource("12_p8ku3")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_xsvr3"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_wgxnn"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_xawy6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xsvr3")
 }],
 "loop": 1,
 "name": &"default",
@@ -212,11 +297,18 @@ animations = [{
 atlas = ExtResource("13_od2no")
 region = Rect2(0, 0, 96, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_g0cbo"]
+atlas = ExtResource("4_ojfj2")
+region = Rect2(0, 0, 96, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_avnxn"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_f0m7x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g0cbo")
 }],
 "loop": 1,
 "name": &"default",
@@ -227,6 +319,7 @@ animations = [{
 script = ExtResource("1_b4umw")
 
 [node name="Ace" type="Node2D" parent="." unique_id=385495541]
+scale = Vector2(2, 2)
 script = ExtResource("2_0spvr")
 metadata/_edit_group_ = true
 
@@ -234,6 +327,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_g4v7s")
 
 [node name="Two" type="Node2D" parent="." unique_id=1449661844]
+scale = Vector2(2, 2)
 script = ExtResource("4_sfjgx")
 metadata/_edit_group_ = true
 
@@ -241,6 +335,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_yf5fn")
 
 [node name="Three" type="Node2D" parent="." unique_id=1356273696]
+scale = Vector2(2, 2)
 script = ExtResource("6_sfjgx")
 metadata/_edit_group_ = true
 
@@ -248,6 +343,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_57qmd")
 
 [node name="Four" type="Node2D" parent="." unique_id=1662294634]
+scale = Vector2(2, 2)
 script = ExtResource("8_etwnt")
 metadata/_edit_group_ = true
 
@@ -255,6 +351,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_d0u6y")
 
 [node name="Five" type="Node2D" parent="." unique_id=2040643748]
+scale = Vector2(2, 2)
 script = ExtResource("10_gc4ft")
 metadata/_edit_group_ = true
 
@@ -262,6 +359,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_3gngh")
 
 [node name="Six" type="Node2D" parent="." unique_id=928918768]
+scale = Vector2(2, 2)
 script = ExtResource("12_5gtnx")
 metadata/_edit_group_ = true
 
@@ -269,6 +367,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_fcnqv")
 
 [node name="Seven" type="Node2D" parent="." unique_id=1952063698]
+scale = Vector2(2, 2)
 script = ExtResource("14_8nkem")
 metadata/_edit_group_ = true
 
@@ -276,6 +375,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_7numd")
 
 [node name="Eight" type="Node2D" parent="." unique_id=1630893445]
+scale = Vector2(2, 2)
 script = ExtResource("16_7ru83")
 metadata/_edit_group_ = true
 
@@ -283,6 +383,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_p1u0y")
 
 [node name="Nine" type="Node2D" parent="." unique_id=241808557]
+scale = Vector2(2, 2)
 script = ExtResource("18_qosg4")
 metadata/_edit_group_ = true
 
@@ -290,6 +391,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_5s0fj")
 
 [node name="Ten" type="Node2D" parent="." unique_id=121351907]
+scale = Vector2(2, 2)
 script = ExtResource("20_p8ku3")
 metadata/_edit_group_ = true
 
@@ -297,6 +399,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_33x8s")
 
 [node name="Jack" type="Node2D" parent="." unique_id=899873151]
+scale = Vector2(2, 2)
 script = ExtResource("22_od2no")
 metadata/_edit_group_ = true
 
@@ -304,6 +407,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_2j2di")
 
 [node name="Queen" type="Node2D" parent="." unique_id=354255800]
+scale = Vector2(2, 2)
 script = ExtResource("24_5pxpk")
 metadata/_edit_group_ = true
 
@@ -311,6 +415,7 @@ metadata/_edit_group_ = true
 sprite_frames = SubResource("SpriteFrames_wgxnn")
 
 [node name="King" type="Node2D" parent="." unique_id=352977707]
+scale = Vector2(2, 2)
 script = ExtResource("26_ay64e")
 metadata/_edit_group_ = true
 

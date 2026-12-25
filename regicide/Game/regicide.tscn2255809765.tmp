@@ -1,0 +1,213 @@
+[gd_scene format=3 uid="uid://m4me7nnhm1xc"]
+
+[ext_resource type="Script" uid="uid://drpnq8u6jwctq" path="res://Game/regicide.gd" id="1_2nce2"]
+[ext_resource type="PackedScene" uid="uid://cn0krdg8vt7bb" path="res://cards/scenes/deck.tscn" id="1_n86lh"]
+
+[node name="Regicide" type="Node2D" unique_id=127529923]
+script = ExtResource("1_2nce2")
+
+[node name="Screen" type="Control" parent="." unique_id=887432517]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+
+[node name="Hand" type="Control" parent="Screen" unique_id=177842790]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -885.0
+offset_top = -412.0
+offset_right = 802.0
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 0
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="Screen/Hand" unique_id=711698045]
+layout_mode = 0
+offset_right = 1687.0
+offset_bottom = 292.0
+color = Color(0.18431373, 0.18431373, 0.18431373, 0.44705883)
+
+[node name="Deck" parent="Screen" unique_id=1049714309 instance=ExtResource("1_n86lh")]
+
+[node name="Ace" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="0" unique_id=385495541]
+visible = false
+
+[node name="Two" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="1" unique_id=1449661844]
+visible = false
+
+[node name="Three" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="2" unique_id=1356273696]
+visible = false
+
+[node name="Four" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="3" unique_id=1662294634]
+visible = false
+
+[node name="Five" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="4" unique_id=2040643748]
+visible = false
+
+[node name="Six" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="5" unique_id=928918768]
+visible = false
+
+[node name="Seven" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="6" unique_id=1952063698]
+visible = false
+
+[node name="Eight" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="7" unique_id=1630893445]
+visible = false
+
+[node name="Nine" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="8" unique_id=241808557]
+visible = false
+
+[node name="Ten" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="9" unique_id=121351907]
+visible = false
+
+[node name="Jack" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="10" unique_id=899873151]
+visible = false
+
+[node name="Queen" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="11" unique_id=354255800]
+visible = false
+
+[node name="King" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="12" unique_id=352977707]
+visible = false
+
+[node name="Ace" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="0" unique_id=2098388389]
+visible = false
+
+[node name="Two" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="1" unique_id=1173798518]
+visible = false
+
+[node name="Three" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="2" unique_id=1014229808]
+visible = false
+
+[node name="Four" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="3" unique_id=1921868274]
+visible = false
+
+[node name="Five" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="4" unique_id=2058836308]
+visible = false
+
+[node name="Six" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="5" unique_id=626160691]
+visible = false
+
+[node name="Seven" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="6" unique_id=332687265]
+visible = false
+
+[node name="Eight" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="7" unique_id=1311373968]
+visible = false
+
+[node name="Nine" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="8" unique_id=410826000]
+visible = false
+
+[node name="Ten" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="9" unique_id=213935835]
+visible = false
+
+[node name="Jack" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="10" unique_id=959418033]
+visible = false
+
+[node name="Queen" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="11" unique_id=477175863]
+visible = false
+
+[node name="King" parent="Screen/Deck/Cards/Diamonds" parent_id_path=PackedInt32Array(1049714309, 679041586) index="12" unique_id=805600092]
+visible = false
+
+[node name="Ace" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="0" unique_id=871704987]
+visible = false
+
+[node name="Two" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="1" unique_id=580585047]
+visible = false
+
+[node name="Three" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="2" unique_id=686284770]
+visible = false
+
+[node name="Four" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="3" unique_id=630803266]
+visible = false
+
+[node name="Five" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="4" unique_id=1473780173]
+visible = false
+
+[node name="Six" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="5" unique_id=1898147367]
+visible = false
+
+[node name="Seven" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="6" unique_id=1131110986]
+visible = false
+
+[node name="Eight" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="7" unique_id=144110471]
+visible = false
+
+[node name="Nine" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="8" unique_id=384745013]
+visible = false
+
+[node name="Ten" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="9" unique_id=1394593737]
+visible = false
+
+[node name="Jack" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="10" unique_id=398026594]
+visible = false
+
+[node name="Queen" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="11" unique_id=2119338918]
+visible = false
+
+[node name="King" parent="Screen/Deck/Cards/Hearts" parent_id_path=PackedInt32Array(1049714309, 715977961) index="12" unique_id=1601285515]
+visible = false
+
+[node name="Ace" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="0" unique_id=543055924]
+visible = false
+
+[node name="Two" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="1" unique_id=1368792322]
+visible = false
+
+[node name="Three" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="2" unique_id=1249717068]
+visible = false
+
+[node name="Four" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="3" unique_id=384144996]
+visible = false
+
+[node name="Five" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="4" unique_id=143560662]
+visible = false
+
+[node name="Six" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="5" unique_id=1895695081]
+visible = false
+
+[node name="Seven" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="6" unique_id=538712356]
+visible = false
+
+[node name="Eight" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="7" unique_id=1792366028]
+visible = false
+
+[node name="Nine" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="8" unique_id=1092680132]
+visible = false
+
+[node name="Ten" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="9" unique_id=2088247894]
+visible = false
+
+[node name="Jack" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="10" unique_id=1159344239]
+visible = false
+
+[node name="Queen" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="11" unique_id=1291513864]
+visible = false
+
+[node name="King" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="12" unique_id=437830617]
+visible = false
+
+[node name="Castle_deck" type="Control" parent="Screen" unique_id=1590724254]
+anchors_preset = 0
+offset_left = 80.0
+offset_top = 63.0
+offset_right = 272.0
+offset_bottom = 319.0
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="Screen/Castle_deck" unique_id=593432637]
+layout_mode = 0
+offset_right = 192.0
+offset_bottom = 256.0
+color = Color(0.18431373, 0.18431373, 0.18431373, 0.2784314)
+
+[editable path="Screen/Deck"]
+[editable path="Screen/Deck/Cards/Clubs"]
+[editable path="Screen/Deck/Cards/Diamonds"]
+[editable path="Screen/Deck/Cards/Hearts"]
+[editable path="Screen/Deck/Cards/Spades"]

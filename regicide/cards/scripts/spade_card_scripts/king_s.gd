@@ -19,7 +19,7 @@ func get_health():
 	return health;
 
 func _on_body_mouse_entered() -> void:
-	pass
+	_on_body_mouse_entered_parent()
 
 func _on_body_mouse_exited() -> void:
-	pass
+	_on_body_mouse_exited_parent()

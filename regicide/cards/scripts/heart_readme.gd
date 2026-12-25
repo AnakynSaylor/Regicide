@@ -42,8 +42,10 @@ func get_suit():
 	return suit.Heart;
 
 func _on_body_mouse_entered_parent() -> void:
-	position.y -= 15;
+	_on_body_mouse_entered_card()
+	
 
 
 func _on_body_mouse_exited_parent() -> void:
-	position.y += 15;
+	_on_body_mouse_exited_card()
+	

@@ -51,8 +51,10 @@ func get_health():
 	return self.get_health();
 
 func _on_body_mouse_entered_parent() -> void:
-	position.y -= 15;
+	_on_body_mouse_entered_card()
+	
 
 
 func _on_body_mouse_exited_parent() -> void:
-	position.y += 15;
+	_on_body_mouse_exited_card()
+	

@@ -13,27 +13,34 @@ offset_right = 1920.0
 offset_bottom = 1080.0
 mouse_filter = 2
 
-[node name="Hand" type="Control" parent="Screen" unique_id=177842790]
+[node name="HandAspectRatioContainer" type="AspectRatioContainer" parent="Screen" unique_id=205503560]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -770.0
-offset_top = -256.0
-offset_right = 766.0
+offset_left = -768.0
+offset_top = -266.0
+offset_right = -768.0
+offset_bottom = -266.0
 grow_horizontal = 2
 grow_vertical = 0
+mouse_filter = 2
+
+[node name="Hand" type="Control" parent="Screen/HandAspectRatioContainer" unique_id=177842790]
+layout_mode = 2
 metadata/_edit_group_ = true
 
-[node name="ColorRect" type="ColorRect" parent="Screen/Hand" unique_id=711698045]
+[node name="ColorRect" type="ColorRect" parent="Screen/HandAspectRatioContainer/Hand" unique_id=711698045]
 layout_mode = 0
 offset_right = 1536.0
 offset_bottom = 256.0
-color = Color(0.1859808, 0.18598095, 0.18598092, 0.2784314)
+mouse_filter = 2
+color = Color(0.18431373, 0.18431373, 0.18431373, 0.44705883)
 
 [node name="Deck" parent="Screen" unique_id=1049714309 instance=ExtResource("1_n86lh")]
+position = Vector2(-192, -256)
 
 [node name="Ace" parent="Screen/Deck/Cards/Clubs" parent_id_path=PackedInt32Array(1049714309, 1575475296) index="0" unique_id=385495541]
 visible = false
@@ -191,15 +198,18 @@ visible = false
 [node name="King" parent="Screen/Deck/Cards/Spades" parent_id_path=PackedInt32Array(1049714309, 221388740) index="12" unique_id=437830617]
 visible = false
 
-[node name="Castle_deck" type="Control" parent="Screen" unique_id=1590724254]
-anchors_preset = 0
-offset_left = 191.0
-offset_top = 90.0
-offset_right = 383.0
-offset_bottom = 346.0
+[node name="CDAspectRatioContainer" type="AspectRatioContainer" parent="Screen" unique_id=296883573]
+layout_mode = 1
+offset_left = 70.0
+offset_top = 70.0
+offset_right = 70.0
+offset_bottom = 70.0
+
+[node name="Castle_deck" type="Control" parent="Screen/CDAspectRatioContainer" unique_id=1590724254]
+layout_mode = 2
 metadata/_edit_group_ = true
 
-[node name="ColorRect" type="ColorRect" parent="Screen/Castle_deck" unique_id=593432637]
+[node name="ColorRect" type="ColorRect" parent="Screen/CDAspectRatioContainer/Castle_deck" unique_id=593432637]
 layout_mode = 0
 offset_right = 192.0
 offset_bottom = 256.0
